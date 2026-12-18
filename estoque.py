@@ -65,7 +65,7 @@ while True:
     elif opcao == "2":
         try:
             repor = int(input("Quantidade de reposição: "))
-            if estoque + repor > 500:
+            if estoque + repor > 10:
                 print("Limite máximo de estoque atingindo! ")
         except ValueError:
             print("Digite apenas numeros.")
