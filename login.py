@@ -38,7 +38,7 @@ while True:
     usuario = input("Usuário: ")
     senha = input("Senha: ")
 
-    if usuario == usuario_correto and senha == senha_correta:
+    if usuario == usuario_correto and senha.isdigit() == senha_correta:
         print(f"Acesso autorizado! Bem-vindo(a): {usuario_correto}")
         break
 
